@@ -14,8 +14,6 @@ export default async function dbConnect(): Promise<void> {
 
     try {
         const db = await mongoose.connect(process.env.MONGO_URI || '')
-        // remove log letter
-        console.log(db)
 
         connection.isConnected = db.connections[0].readyState
 
